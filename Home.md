@@ -90,3 +90,10 @@ await new Promise(() => {});
 ```
 
 To start querying, refer to the quickstart examples linked in the bindings section above as well as the [query syntax](https://spacetimedb.com/docs/sql) reference.
+
+## Useful links
+
+- [Bitminers Discord server](https://discord.gg/DzWmy6UrRm)
+- [Prebuilt bindings](https://github.com/BitCraftToolBox/BitCraft_Bindings)
+- [Static game data dumps](https://github.com/BitCraftToolBox/BitCraft_GameData)
+- [infernap's steamauth](https://github.com/infernap12/steam-auth)
