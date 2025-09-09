@@ -21,7 +21,7 @@ SpacetimeDB exposes an endpoint that you can call to retrieve the database schem
 
 ### sats-json
 
-This is a representation of SATS (a custom data format used by SpacetimeDB) in JSON. If you are using bindings, you do not have to care about this.
+This is a representation of SATS (a custom data format used by SpacetimeDB) in JSON. If you are using bindings, you do not have to care about this. You can read more about it [here](https://spacetimedb.com/docs/sats-json).
 
 ## Generating bindings
 
@@ -51,6 +51,8 @@ Then, you can run the following command to generate bindings for the language of
 ```sh
 spacetime generate --lang typescript --out-dir bindings --module-def schema.json
 ```
+
+For guidance on how to use the generated code, check out the official [SDK quickstarts](https://spacetimedb.com/docs/sdks) examples.
 
 ## Logging in
 
@@ -86,3 +88,5 @@ DbConnection.builder()
 
 await new Promise(() => {});
 ```
+
+To start querying, refer to the quickstart examples linked in the bindings section above as well as the [query syntax](https://spacetimedb.com/docs/sql) reference.
