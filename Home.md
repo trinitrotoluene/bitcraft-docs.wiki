@@ -34,7 +34,7 @@ First, we need to retrieve the schema from one of the region modules - it is exp
 curl -s \
   'https://bitcraft-early-access.spacetimedb.com/v1/database/bitcraft-1/schema?version=9' | \
   jq '{ V9: . }' \
-  > bindings.json
+  > schema.json
 ```
 ### SpacetimeDB CLI
 
